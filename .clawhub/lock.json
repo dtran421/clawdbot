@@ -4,6 +4,10 @@
     "gog": {
       "version": "1.0.0",
       "installedAt": 1774224061303
+    },
+    "ontology": {
+      "version": "1.0.4",
+      "installedAt": 1774396401226
     }
   }
 }

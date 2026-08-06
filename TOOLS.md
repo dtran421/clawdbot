@@ -37,4 +37,20 @@ Skills are shared. Your setup is yours. Keeping them apart means you can update 
 
 ---
 
+## Secret Management (Doppler)
+
+Use Doppler for all secrets. Never store credentials in files.
+
+- Login: `doppler login`
+- Setup project: `doppler setup`
+- Set secret: `doppler secrets set KEY=value`
+- Get secret: `doppler secrets get KEY`
+- Run command with secrets: `doppler run -- your-command`
+- Export to env: `eval $(doppler secrets export)`
+
+**Current secrets:**
+- `CLAWDBOT_PASSWORD` - GOG keyring password
+
+---
+
 Add whatever helps you do your job. This is your cheat sheet.
